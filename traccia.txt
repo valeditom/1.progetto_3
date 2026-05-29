@@ -1,0 +1,63 @@
+Parte 1 – Variabili e Tipi di Dati
+
+1.	Definisci variabili per rappresentare le seguenti informazioni di un cliente:
+2.	nome (stringa),
+3.	età (intero),
+4.	saldo conto (float),
+5.	stato VIP (booleano).✅ Esempio: nome = "Mario Rossi", eta = 34, saldo = 2500.75, vip = True
+6.	Crea una lista di destinazioni disponibili (almeno 5 città).
+7.	Definisci un dizionario che associa ogni destinazione a un prezzo medio del viaggio.
+__________________________________________________________________________________________________________________________________________________________
+
+Parte 2 – Programmazione ad Oggetti (OOP)
+
+1.	Crea una classe Cliente con attributi: nome, età, vip.
+2.	Aggiungi un metodo per stampare le informazioni.
+3.	Crea una classe Viaggio con attributi: destinazione, prezzo, durata in giorni.
+4.	Crea una classe Prenotazione che colleghi un cliente a un viaggio.
+5.	Deve calcolare l’importo finale, con sconto del 10% se il cliente è VIP.
+6.	Aggiungi un metodo dettagli() che stampa le informazioni complete.
+__________________________________________________________________________________________________________________________________________________________
+
+Parte 3 – NumPy
+
+1.	Genera un array NumPy di 100 prenotazioni simulate, con prezzi casuali fra 200 e 2000 €.
+2.	Calcola e stampa:
+3.	prezzo medio,
+4.	prezzo minimo e massimo,
+5.	deviazione standard,
+6.	percentuale di prenotazioni sopra la media.
+__________________________________________________________________________________________________________________________________________________________
+
+Parte 4 – Pandas
+
+1.	Crea un DataFrame Pandas con colonne:Cliente, Destinazione, Prezzo, Giorno_Partenza, Durata, Incasso.
+2.	Calcola con Pandas:
+3.	incasso totale dell’agenzia,
+4.	incasso medio per destinazione,
+5.	top 3 destinazioni più vendute.
+__________________________________________________________________________________________________________________________________________________________
+
+Parte 5 – Matplotlib
+
+1.	Crea un grafico a barre che mostri l’incasso per ogni destinazione.
+2.	Crea un grafico a linee che mostri l’andamento giornaliero degli incassi.
+3.	Crea un grafico a torta che mostri la percentuale di vendite per ciascuna destinazione.
+__________________________________________________________________________________________________________________________________________________________
+
+Parte 6 – Analisi Avanzata
+
+1.	Raggruppa i viaggi in categorie:
+•	"Europa", "Asia", "America", "Africa".(Puoi usare un dizionario che associa ogni destinazione a una categoria).
+1.	Calcola con Pandas:
+2.	incasso totale per categoria,
+3.	durata media dei viaggi per categoria.
+4.	Salva il DataFrame aggiornato in un CSV chiamato prenotazioni_analizzate.csv.
+__________________________________________________________________________________________________________________________________________________________
+
+Parte 7 – Estensioni
+
+1.	Crea una funzione che restituisce i N clienti con più prenotazioni.
+2.	Realizza un grafico combinato (barre + linea) che mostri:
+3.	barre = incasso medio per categoria,
+4.	linea = durata media per categoria.
